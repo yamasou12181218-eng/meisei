@@ -575,7 +575,15 @@
     import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
     // ▼ Googleサイト等で独自にFirebaseを使う場合は、ここに設定を直接記述してください
-    const customFirebaseConfig = null; // 例: { apiKey: "...", authDomain: "...", projectId: "...", ... }
+    const customFirebaseConfig = {
+      apiKey: "AIzaSyBXEq-xnm_Pqzv5beCFqSAqivMONNdx3bk",
+      authDomain: "my-parking-app-cf4ea.firebaseapp.com",
+      projectId: "my-parking-app-cf4ea",
+      storageBucket: "my-parking-app-cf4ea.firebasestorage.app",
+      messagingSenderId: "154624882694",
+      appId: "1:154624882694:web:eaad7e2c7375cc72d7eb87",
+      measurementId: "G-GX0PG3V3WX"
+    };
 
     const appId = typeof __app_id !== 'undefined' ? __app_id : 'parking-app-default';
     const firebaseConfig = typeof __firebase_config !== 'undefined' && __firebase_config ? JSON.parse(__firebase_config) : customFirebaseConfig;
